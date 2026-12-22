@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaza Hope | معاً نصنع الأمل</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            Gaza <span>Hope</span>
+        </div>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#about">عن المبادرة</a>
+            <a href="#aid">المساعدات</a>
+            <a href="#donate">تبرع الآن</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <h1>معاً نصنع الأمل لأهل غزة</h1>
+
+            <p>
+                مبادرة إنسانية شخصية مستقلة تهدف إلى جمع التبرعات
+                والمساهمة في توفير الغذاء والدواء والاحتياجات
+                الأساسية للعائلات المحتاجة في قطاع غزة.
+            </p>
+
+            <a href="#donate" class="donate-btn">
+                ساهم في المساعدة
+            </a>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>من نحن؟</h2>
+
+        <p>
+            Gaza Hope مبادرة إنسانية شخصية مستقلة
+            تسعى إلى دعم العائلات المحتاجة في غزة
+            من خلال المساعدات الإنسانية والتبرعات.
+            المبادرة ليست مؤسسة خيرية مسجلة.
+        </p>
+
+    </section>
+
+    <!-- Aid Section -->
+    <section class="aid" id="aid">
+
+        <h2>مجالات المساعدة</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>المساعدات الغذائية</h3>
+                <p>المساهمة في توفير الغذاء للعائلات المحتاجة.</p>
+            </div>
+
+            <div class="card">
+                <h3>المساعدات الطبية</h3>
+                <p>المساهمة في توفير الاحتياجات الطبية الأساسية.</p>
+            </div>
+
+            <div class="card">
+                <h3>الاحتياجات الأساسية</h3>
+                <p>دعم العائلات بالاحتياجات الضرورية للحياة.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="donation-section" id="donate">
+
+        <div class="donation-container">
+
+            <span class="donation-label">GAZA HOPE</span>
+
+            <h2>كن سبباً في صناعة الأمل ❤️</h2>
+
+            <p class="donation-description">
+                مساهمتك تساعد في دعم العائلات المحتاجة
+                وتوفير الغذاء والدواء والاحتياجات الأساسية.
+            </p>
+
+            <!-- Donation Amount -->
+            <h3>اختر مبلغ التبرع</h3>
+
+            <div class="amount-options">
+
+                <button class="amount-btn" data-amount="5">$5</button>
+                <button class="amount-btn" data-amount="10">$10</button>
+                <button class="amount-btn" data-amount="20">$20</button>
+                <button class="amount-btn" data-amount="50">$50</button>
+                <button class="amount-btn" data-amount="100">$100</button>
+
+            </div>
+
+            <!-- Selected Amount -->
+            <div class="selected-donation">
+                <span>المبلغ المختار:</span>
+                <strong id="selectedAmount">$10</strong>
+            </div>
+
+            <!-- Payment Method -->
+            <div class="payment-box">
+
+                <h3>التبرع باستخدام USDT</h3>
+
+                <div class="payment-method">
+
+                    <span class="usdt-icon">₮</span>
+
+                    <div>
+                        <strong>USDT</strong>
+                        <p>شبكة Base</p>
+                    </div>
+
+                </div>
+
+                <!-- Network Warning -->
+                <p class="payment-notice">
+                    يرجى التأكد من اختيار شبكة Base
+                    عند إرسال التبرع.
+                    لا ترسل الأموال عبر شبكة مختلفة.
+                </p>
+
+                <!-- Wallet Address -->
+                <h4>عنوان محفظة التبرعات</h4>
+
+                <div class="wallet-address" dir="ltr">
+                    0xa4FFfEcA0D1De18d334016Cb734E7696B43B3204
+                </div>
+
+                <!-- Copy Wallet Button -->
+                <button class="copy-btn" id="copyWallet" type="button">
+                    نسخ عنوان المحفظة
+                </button>
+
+                <p id="copyMessage"></p>
+
+                <!-- Professional QR Code Card -->
+                <div class="wallet-qr">
+
+                    <div class="qr-heading">
+                        <span class="qr-icon">▦</span>
+                        <h4>امسح رمز QR للتبرع</h4>
+                    </div>
+
+                    <p class="qr-description">
+                        استخدم كاميرا هاتفك أو تطبيق المحفظة
+                        لمسح الرمز والوصول إلى عنوان التبرع.
+                    </p>
+
+                    <div class="qr-image-wrapper">
+
+                        <img
+                            src="images/WhatsApp Image 2026-12-22 at 11.08.17 AM.jpeg"
+                            alt="Gaza Hope USDT Wallet QR Code"
+                            class="qr-image">
+
+                    </div>
+
+                    <div class="qr-network">
+                        <span class="network-dot"></span>
+                        USDT Network: Base
+                    </div>
+
+                    <p class="qr-footer">
+                        معاً نصنع الأمل لأهل غزة ❤️
+                    </p>
+
+                </div>
+
+                <!-- Transparency -->
+                <p class="transparency-note">
+                    نحرص على الشفافية في توثيق التبرعات
+                    والمساعدات التي يتم تنفيذها.
+                </p>
+
+            </div>
+
+            <p class="transparency-note">
+                يرجى الاحتفاظ بإثبات التحويل
+                والتأكد من وصول التبرع إلى المحفظة.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Gaza Hope - Together We Bring Hope
+        </p>
+
+        <p>
+            مبادرة إنسانية شخصية مستقلة لدعم العائلات المحتاجة في غزة.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
